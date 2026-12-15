@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, this is Haotian Fenrir Li</h1>
+<h1 align="center">Hi 👋, this is Haotian Li</h1>
 <p align="center">
   🚀 Neuroscience and Statistical Physics.
 </p>
